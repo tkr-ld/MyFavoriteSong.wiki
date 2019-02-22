@@ -1,6 +1,7 @@
 # MyfavoriteSong
 
 * ライブやコンサートのセットリスト共有用のアプリケーション
+* ミュージシャンの登録・検索・閲覧とそれに紐づいたセットリストの登録・閲覧を行うことができる
 
 ## URL
 https://myfavoritesong.herokuapp.com
